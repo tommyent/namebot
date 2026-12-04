@@ -1,8 +1,29 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Namebot</title>
-        <link>https://tommyent.github.io/namebot/</link>
-        <description>Namebot updates</description>
+        <item>
+            <title>1.0</title>
+            <pubDate>Fri, 04 Dec 2026 04:56:28 -0500</pubDate>
+            <link>https://tommyent.github.io/namebot/</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/tommyent/namebot/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Namebot 1.0
+
+Namebot matches movie and TV filenames against TMDB, then renames and moves them into your media library.
+
+- Pick a destination and a naming format for each preset. Preview the new paths before moving any files.
+- Review ambiguous matches, keep both copies of a movie, or replace a copy and restore it later with **File › Previous Copies…**.
+- Check for new releases from **Namebot › Check for Updates…**.
+
+If you used a pre-release build, choose your Movies and TV Episodes destinations again. The app can use the TMDB credential you already saved to Keychain.
+
+macOS 14 or later, Apple silicon
+]]></description>
+            <enclosure url="https://github.com/tommyent/namebot/releases/download/v1.0/Namebot-1.0.dmg" length="8109989" type="application/octet-stream" sparkle:edSignature="pc+sfhGhxqVvaxMwoSo0XcNUnJcxUgk0h92xLVGYgllLADgc50P3oZLsNt/TYj5s+YtEPtSuCXp58OLSZXliCw=="/>
+        </item>
     </channel>
 </rss>
