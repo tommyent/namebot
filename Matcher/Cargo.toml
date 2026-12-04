@@ -1,0 +1,17 @@
+[package]
+name = "namebot-matcher"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+
+[dependencies]
+mnamer = { git = "https://github.com/jkwill87/mnamer.git", rev = "5feeda2cb7930cc12079e0357cc6a4f4bc960ee3" }
+reqwest = { version = "0.13", default-features = false, features = ["json", "rustls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt"] }
+
+[profile.release]
+strip = true
+lto = "thin"

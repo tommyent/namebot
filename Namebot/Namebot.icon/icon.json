@@ -1,0 +1,29 @@
+{
+  "fill": {
+    "linear-gradient": [
+      "extended-srgb:0.55294,0.58824,0.65098,1.00000",
+      "extended-srgb:0.25490,0.27843,0.31765,1.00000"
+    ]
+  },
+  "groups": [
+    {
+      "layers": [
+        {
+          "name": "Robot and paper",
+          "image-name": "Robot and paper.png"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.18
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  }
+}

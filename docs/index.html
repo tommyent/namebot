@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Namebot is a Mac app that matches, renames, and moves movies and TV episodes into your media library.">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <title>Namebot — Movie and TV file renamer for Mac</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="preview.js" defer></script>
+</head>
+<body>
+  <header class="nav">
+    <div class="site-header wrap">
+      <a class="skip" href="#content">Skip to content</a>
+      <a href="./"><img class="logo" src="assets/logo-on-dark.png" width="600" height="168" alt="Namebot"></a>
+      <a class="source" href="https://github.com/tommyent/namebot">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="content" tabindex="-1">
+    <section class="hero" data-enter aria-labelledby="page-title">
+      <div class="wrap">
+        <div class="hero-text">
+          <div class="intro">
+            <div>
+              <h1 id="page-title">Movie and TV renamer for Mac</h1>
+              <p class="lede">Drop in messy filenames. Namebot matches titles against TMDB and previews where each file will go.</p>
+            </div>
+            <div class="get-app">
+              <a class="download" href="https://github.com/tommyent/namebot/releases/latest/download/Namebot.dmg">Download Namebot <span aria-hidden="true">↓</span></a>
+              <small class="requirement">macOS 14 or later, Apple silicon</small>
+            </div>
+          </div>
+
+          <div class="preview-gallery">
+            <a class="preview" href="assets/namebot-movies.webp" title="Open the full-size screenshot">
+              <img src="assets/namebot-movies.webp" width="1120" height="442" alt="The Movies preset previews new filenames for The Matrix and its subtitle, Spirited Away, and The Grand Budapest Hotel. King Kong needs a match.">
+              <img src="assets/namebot-preview.webp" width="1120" height="442" alt="Namebot’s TV Episodes preset previews new filenames and season folders for four Scrubs videos and an English subtitle." aria-hidden="true">
+            </a>
+            <div class="preview-switcher" role="group" aria-label="Namebot screenshots" aria-describedby="preview-help" hidden>
+              <button type="button" aria-pressed="true">Movies</button>
+              <span aria-hidden="true">·</span>
+              <button type="button" aria-pressed="false">TV</button>
+            </div>
+            <span id="preview-help" hidden>Choosing a screenshot stops automatic switching.</span>
+          </div>
+        </div>
+
+        <ul class="features" role="list" aria-label="Namebot features">
+          <li>Custom movie and TV naming</li>
+          <li>Manual review for uncertain matches</li>
+          <li>Restore replaced files</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,28 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+		A10000000000000000000001 = {isa = PBXProject; buildConfigurationList = A10000000000000000000009; mainGroup = A10000000000000000000002; packageReferences = (A10000000000000000000010,); productRefGroup = A10000000000000000000004; preferredProjectObjectVersion = 77; projectDirPath = ""; targets = (A10000000000000000000006,); };
+		A10000000000000000000002 = {isa = PBXGroup; children = (A10000000000000000000003, A10000000000000000000004,); sourceTree = "<group>"; };
+		A10000000000000000000003 = {isa = PBXFileSystemSynchronizedRootGroup; path = Namebot; sourceTree = "<group>"; };
+		A10000000000000000000004 = {isa = PBXGroup; children = (A10000000000000000000005,); name = Products; sourceTree = "<group>"; };
+		A10000000000000000000005 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = Namebot.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000006 = {isa = PBXNativeTarget; buildConfigurationList = A1000000000000000000000A; buildPhases = (A10000000000000000000007, A10000000000000000000013, A10000000000000000000008, A1000000000000000000000F,); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (A10000000000000000000003,); name = Namebot; packageProductDependencies = (A10000000000000000000011,); productName = Namebot; productReference = A10000000000000000000005; productType = "com.apple.product-type.application"; };
+		A10000000000000000000007 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A10000000000000000000008 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A10000000000000000000009 = {isa = XCConfigurationList; buildConfigurations = (A1000000000000000000000B, A1000000000000000000000C,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A1000000000000000000000A = {isa = XCConfigurationList; buildConfigurations = (A1000000000000000000000D, A1000000000000000000000E,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A1000000000000000000000B = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; MACOSX_DEPLOYMENT_TARGET = 14.0; SDKROOT = macosx; SWIFT_VERSION = 6.0; }; name = Debug; };
+		A1000000000000000000000C = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; MACOSX_DEPLOYMENT_TARGET = 14.0; SDKROOT = macosx; SWIFT_VERSION = 6.0; }; name = Release; };
+		A1000000000000000000000D = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = Namebot; CODE_SIGN_IDENTITY = "-"; ENABLE_APP_SANDBOX = NO; ENABLE_USER_SCRIPT_SANDBOXING = NO; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = "Namebot-Info.plist"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks"; MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 3; PRODUCT_BUNDLE_IDENTIFIER = com.tommyent.namebot; PRODUCT_NAME = "$(TARGET_NAME)"; }; name = Debug; };
+		A1000000000000000000000E = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = Namebot; CODE_SIGN_IDENTITY = "-"; ENABLE_APP_SANDBOX = NO; ENABLE_USER_SCRIPT_SANDBOXING = NO; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = "Namebot-Info.plist"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks"; MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 3; PRODUCT_BUNDLE_IDENTIFIER = com.tommyent.namebot; PRODUCT_NAME = "$(TARGET_NAME)"; }; name = Release; };
+		A1000000000000000000000F = {isa = PBXShellScriptBuildPhase; buildActionMask = 2147483647; files = (); inputPaths = ("$(PROJECT_DIR)/LICENSE", "$(PROJECT_DIR)/LICENSE.sparkle.txt", "$(PROJECT_DIR)/Matcher/build.sh", "$(PROJECT_DIR)/Matcher/acknowledgements.py", "$(PROJECT_DIR)/Matcher/Cargo.toml", "$(PROJECT_DIR)/Matcher/Cargo.lock", "$(PROJECT_DIR)/Matcher/src/main.rs", "$(PROJECT_DIR)/Matcher/LICENSE.mnamer.txt", "$(PROJECT_DIR)/Matcher/LICENSE.whatlang-0.18.0.txt",); name = "Build Rust Matcher"; outputPaths = ("$(TARGET_BUILD_DIR)/$(CONTENTS_FOLDER_PATH)/Helpers/namebot-matcher", "$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/LICENSE.mnamer.txt", "$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/Acknowledgements.txt",); runOnlyForDeploymentPostprocessing = 0; shellPath = /bin/sh; shellScript = "/bin/sh \"$PROJECT_DIR/Matcher/build.sh\""; };
+		A10000000000000000000010 = {isa = XCRemoteSwiftPackageReference; repositoryURL = "https://github.com/sparkle-project/Sparkle.git"; requirement = {kind = upToNextMajorVersion; minimumVersion = 2.10.1; }; };
+		A10000000000000000000011 = {isa = XCSwiftPackageProductDependency; package = A10000000000000000000010; productName = Sparkle; };
+		A10000000000000000000012 = {isa = PBXBuildFile; productRef = A10000000000000000000011; };
+		A10000000000000000000013 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000012,); runOnlyForDeploymentPostprocessing = 0; };
+	};
+	rootObject = A10000000000000000000001;
+}
